@@ -69,6 +69,15 @@ SELECT Sukunimi, Etunimi, Puhelinnumero
 FROM Tyontekija, Liittyma
 ```
 
+## Sisäliitos
+Yleisin tyyppi, haluamme tiedot kaikista työntekijöistä, joille on merkitty puhelinnumero `Liittymä`-tauluun
+
+```tsql
+-- Sisäliitos taulujen välillä
+SELECT Sukunimi, Etunimi, Puhelinnumero
+FROM Tyontekija INNER JOIN Liittyma ON 
+Tyontekija.TyontekijaID = Liittyma.TyontekijaID
+```
 
 
 
