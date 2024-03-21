@@ -13,6 +13,15 @@ Ylläolevassa kuvassa on yksi-moneen-relaatio `Työntekijä`-taulun ja `Liittym�
 
 ![image](https://github.com/ElinaSa/SQLServerAsennus/assets/156064412/c621ccd2-ba96-4986-96d3-d909bb18b902)
 
+## Yksi-yhteen relaatio
+Seuraavassa esimerkissä yhdellä työntekijällä on yksi työnimike. Relaatio on sallittu mutta turha, sillä taulut voidaan yhdistää. 
+
+![image](https://github.com/ElinaSa/SQLServerAsennus/assets/156064412/a35a5802-9699-462c-9cb5-e39fc2205fe7)
+
+Yhdistämisen jälkeen tilanne on tämä:
+
+
+
 Avain kuvaa yhtä ja äärettömänmerkki monta.
 
 
