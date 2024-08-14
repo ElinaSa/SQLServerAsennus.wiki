@@ -53,7 +53,7 @@ Relaatiot vaikuttavat tietojen syöttöön, päivittämiseen ja poistamiseen. Va
 
 * Sisäliitos (INNER JOIN) -> tulee oletuksena perus-viiteavain-parista
 * Ristiliitos (CROSS JOIN) -> ehdot puuttuvat kokonaan, kaikki mahdolliset kombinaatiot
-* Vasen ulkoliitos (LIGHT OUTER JOIN)
+* Vasen ulkoliitos (LEFT OUTER JOIN)
 * Oikea ulkoliitos (RIGHT OUTER JOIN)
 * Täydellinen ulkoliitos (FULL OUTER JOIN)
 * Luonnollinen liitos (NATURAL JOIN)
